@@ -1,0 +1,35 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="ATV.tr" tvg-logo="https://i.imgur.com/HyVUwFC.png" group-title="Türkiye - Popüler",ATV (Türkiye)
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
+#EXTINF:-1 tvg-id="KanalD.tr" tvg-logo="https://i.imgur.com/9o1atM6.png" group-title="Türkiye - Popüler",Kanal D
+https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
+#EXTINF:-1 tvg-id="NOW.tr" tvg-logo="https://i.imgur.com/5EYjWK7.png" group-title="Türkiye - Popüler",NOW
+https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
+#EXTINF:-1 tvg-id="StarTV.tr" tvg-logo="https://i.imgur.com/9O3DHRB.png" group-title="Türkiye - Popüler",Star TV
+https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&sid=8l4w3lst4co5
+#EXTINF:-1 tvg-id="ShowTV.tr" tvg-logo="https://i.imgur.com/1l7SCCu.png" group-title="Türkiye - Popüler",Show TV
+https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8
+#EXTINF:-1 tvg-id="TRT1.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/TRT_1_logo_%282021-%29.svg/960px-TRT_1_logo_%282021-%29.svg.png" group-title="Türkiye - Popüler",TRT 1
+https://tv-trt1.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRT1.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/TRT_1_logo_%282021-%29.svg/960px-TRT_1_logo_%282021-%29.svg.png" group-title="Türkiye - Popüler",TRT 1 (720p yedek)
+https://tv-trt1.medya.trt.com.tr/master_720p.m3u8
+#EXTINF:-1 tvg-id="AzTV.az" tvg-logo="https://i.imgur.com/8QjHq7H.png" group-title="Azerbaycan - Popüler",AzTV
+https://operativmm.az/tvs/az/stream9/index.m3u8
+#EXTINF:-1 tvg-id="ITV.az" tvg-logo="https://i.imgur.com/ITV.png" group-title="Azerbaycan - Popüler",İctimai TV (ITV)
+https://live.itv.az/itv.m3u8
+#EXTINF:-1 tvg-id="Xezer.az" tvg-logo="https://i.imgur.com/Xezer.png" group-title="Azerbaycan - Popüler",Xazar TV
+https://xezer.tvstream.az/hls/stream/index.m3u8
+#EXTINF:-1 tvg-id="ARB24.az" tvg-logo="https://i.imgur.com/ARB24.png" group-title="Azerbaycan - Popüler",ARB 24
+https://operativmm.az/tvs/arb24/stream/index.m3u8
+#EXTINF:-1 tvg-id="Space.az" tvg-logo="https://i.imgur.com/Space.png" group-title="Azerbaycan - Popüler",Space TV
+https://operativmm.az/tvs/space/stream8/index.m3u8
+#EXTINF:-1 tvg-id="CBCSport.az" tvg-logo="https://i.imgur.com/CBCSport.png" group-title="Azerbaycan - Spor",CBC Sport
+https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8
+#EXTINF:-1 tvg-id="BakuTV.az" tvg-logo="https://i.imgur.com/BakuTV.png" group-title="Azerbaycan - Popüler",Baku TV
+https://rtmp.baku.tv/hls/bakutv.m3u8
+#EXTINF:-1 tvg-id="ATVAzerbaijan.az" tvg-logo="https://i.imgur.com/ATVAz.png" group-title="Azerbaycan - Popüler",ATV Azerbaijan
+https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
+#EXTINF:-1 tvg-id="FTV.az" tvg-logo="https://i.imgur.com/FTV.png" group-title="Azerbaycan - Popüler",FTV Azerbaijan
+https://stream.ftv.az/live/ftv.m3u8
+#EXTINF:-1 tvg-id="ShowPlus.az" tvg-logo="https://i.imgur.com/ShowPlus.png" group-title="Azerbaycan - Popüler",Show Plus TV
+https://rtmp.showplus.tv/hls/myshow.m3u8
